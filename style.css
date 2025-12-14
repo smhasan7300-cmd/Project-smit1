@@ -1,0 +1,137 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #7a7a7a;
+}
+ .Navbar{
+display: flex;
+justify-content: space-between;
+align-items: left;
+background-color: black
+}
+
+.logo{
+    background-color: black;
+    height: 100px;
+    color: #be7c10;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+    justify-items: center;
+}
+.Menu{
+    list-style: none;
+    display: flex; 
+    text-align: left;
+    gap: 30px;
+}
+.Menu li{
+ margin-right: 25px;
+}
+.Menu li a{
+    color: #f6f4f4;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+}
+.Menu li a:hover{
+    color: #f39c12;
+}
+
+div {
+        color: white;
+        background-color: grey;
+    ;text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+.p { justify-content: center;
+    gap: 40px;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#para{
+    padding: 30px;
+}
+.btn  {
+    background-color: rgb(216, 145, 11);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+.btn:hover{
+    background-color: rgb(240, 162, 17);
+}
+.btn{
+margin-top: 30px;    
+}
+.A{
+     box-shadow: 0px 2px 5px;
+    border-radius: 8px;
+    padding: 1px;
+    margin: 1px auto;
+    max-width: 400px;
+}
+ 
+
+.B{
+    box-shadow: 0px 2px 5px;
+    border-radius: 8px;
+    padding: 1px;
+    margin: 15px auto;
+    max-width: 400px;
+}
+.About{
+    background-color: rgb(31, 30, 30);
+font-size: large;
+height: 80vh;
+text-align: left;
+padding: Right 40px;;
+}
+#portfolio{ 
+    display: flex;
+    gap: 35px;
+}
+#portfolio img{
+    width: 23;
+    height: 200px;
+    border-radius: 10px;
+    height: 80vh; 
+}
+
+.contact{
+    padding: 2rem 1rem ;
+    background: #222222;
+    color: #fff;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 05px;
+}
+
+.contact .section-title{
+    font-size: 4rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 1rem;
+    position: relative;
+}
+.contact .section-title::after{
+    content: '';
+    width: 200px;
+    height: 5px;
+    background: #f39c12;
+    margin: 0.5rem;
+}
+.contact .contact-form{
+    max-width: 450px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: #333;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(11, 9, 9, 0.2);
+}
